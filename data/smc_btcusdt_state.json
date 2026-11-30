@@ -6,7 +6,7 @@
   "last_executed_notional_inr": 1359.8087075159788,
   "last_executed_qty": 0.00024628608527086705,
   "last_executed_side": "BUY",
-  "last_processed_close_time": 1796025599999,
+  "last_processed_close_time": 1796068799999,
   "last_sequence_direction": "BUY",
   "last_signal": {
     "confirmed_close_time": 1795939199999,
@@ -17,7 +17,7 @@
     "signal": "BUY"
   },
   "losses": 7,
-  "max_drawdown_pct": 23.180452259551107,
+  "max_drawdown_pct": 23.648401818045347,
   "position": {
     "avg_entry_price_inr": 7028522.263885813,
     "cost_basis_inr": 75303.35093348226,
