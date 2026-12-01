@@ -1,15 +1,15 @@
 # BTCUSDT 15m Paper Trader — Latest Report
 
 - Starting demo money: **$100.00**
-- Current equity: **$90.3235**
-- Closed balance: **$90.3235**
-- Total P&L: **$-9.6765 (-9.68%)**
-- Realized P&L: **$-9.6765**
+- Current equity: **$89.4730**
+- Closed balance: **$89.4730**
+- Total P&L: **$-10.5270 (-10.53%)**
+- Realized P&L: **$-10.5270**
 - Unrealized P&L estimate: **$0.0000**
-- Closed trades: **65** | Wins: **20** | Losses: **45** | Win rate: **30.77%**
+- Closed trades: **66** | Wins: **20** | Losses: **46** | Win rate: **30.30%**
 - Max drawdown: **13.79%**
-- Last BTCUSDT close: **$59,769.99**
-- Last processed candle close time (ms): `1796082299999`
+- Last BTCUSDT close: **$61,299.74**
+- Last processed candle close time (ms): `1796127299999`
 
 ## Open position
 
