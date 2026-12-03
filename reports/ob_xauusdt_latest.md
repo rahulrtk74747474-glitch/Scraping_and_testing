@@ -1,16 +1,16 @@
 # XAUUSDT 15m Order-Block Paper Trader — Latest
 
 - Starting demo money: **₹100,000.00**
-- Current equity: **₹95,580.21**
+- Current equity: **₹98,969.69**
 - Cash: **₹0.00**
-- Total P&L: **₹-4,419.79 (-4.42%)**
+- Total P&L: **₹-1,030.31 (-1.03%)**
 - Realized P&L: **₹-5,005.24**
-- Unrealized P&L: **₹585.45**
+- Unrealized P&L: **₹3,974.93**
 - Closed trades: **30** | Wins: **9** | Losses: **21** | Win rate: **30.00%**
 - Max drawdown: **7.09%**
-- Latest source close: **3,657.000000 USD**
-- USD/INR used this run: **92.9800**
-- Last processed candle: `2026-12-02T10:59:59.999000+00:00`
+- Latest source close: **3,787.500000 USD**
+- USD/INR used this run: **92.9600**
+- Last processed candle: `2026-12-03T13:29:59.999000+00:00`
 
 ## Position
 
@@ -22,10 +22,10 @@
 ## Latest detected order block
 
 - Signal: **BULLISH_OB**
-- Confirmation time: `2026-12-02T04:29:59.999000+00:00`
-- Original OB candle open time: `2026-12-02T03:00:00+00:00`
-- OB high / avg / low: **3600.199951 / 3598.199951 / 3596.199951**
-- Move used by indicator: **0.6950%**
+- Confirmation time: `2026-12-03T10:14:59.999000+00:00`
+- Original OB candle open time: `2026-12-03T08:45:00+00:00`
+- OB high / avg / low: **3680.500000 / 3678.150024 / 3675.800049**
+- Move used by indicator: **1.7296%**
 
 ## Rules mirrored from the supplied Pine indicator
 
