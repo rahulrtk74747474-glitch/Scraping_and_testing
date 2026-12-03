@@ -4,27 +4,54 @@ _This file is rebuilt automatically by the strategy workflow. A new closed trade
 
 ## Journal summary
 
-- Closed trade records: **10**
-- Profits / losses: **3 / 7**
-- Net realized P&L in journal: **₹-3,801.33**
-- Average return per closed trade: **-5.9319%**
+- Closed trade records: **11**
+- Profits / losses: **3 / 8**
+- Net realized P&L in journal: **₹-6,235.30**
+- Average return per closed trade: **-7.1180%**
 
 ## Quick history
 
 | # | Exit | Symbol | Direction | Result | Net P&L | Return | Exit reason |
 |---:|---|---|---|---|---:|---:|---|
-| 1 | 2026-11-29 09:29:59 IST | BTCUSDT | LONG | LOSS | ₹-381.97 | -21.9553% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
-| 2 | 2026-11-25 13:29:59 IST | BTCUSDT | LONG | LOSS | ₹-413.41 | -23.6572% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
-| 3 | 2026-11-06 13:29:59 IST | BTCUSDT | LONG | LOSS | ₹-1,607.24 | -6.7874% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule LADDER at 50.0%. |
-| 4 | 2026-11-04 01:29:59 IST | BTCUSDT | LONG | LOSS | ₹-894.06 | -3.4755% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
-| 5 | 2026-10-31 17:29:59 IST | BTCUSDT | LONG | LOSS | ₹-1,231.46 | -4.7147% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
-| 6 | 2026-10-23 17:29:59 IST | BTCUSDT | LONG | LOSS | ₹-126.08 | -0.4788% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
-| 7 | 2026-10-18 09:29:59 IST | BTCUSDT | LONG | PROFIT | ₹15.75 | 0.0600% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
-| 8 | 2026-10-14 05:29:59 IST | BTCUSDT | LONG | LOSS | ₹-765.79 | -1.5355% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
-| 9 | 2026-10-04 13:29:59 IST | BTCUSDT | LONG | PROFIT | ₹1,327.05 | 2.6738% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
-| 10 | 2026-09-27 09:29:59 IST | BTCUSDT | LONG | PROFIT | ₹275.88 | 0.5518% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
+| 1 | 2026-12-03 09:29:59 IST | BTCUSDT | LONG | LOSS | ₹-2,433.97 | -18.9793% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
+| 2 | 2026-11-29 09:29:59 IST | BTCUSDT | LONG | LOSS | ₹-381.97 | -21.9553% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
+| 3 | 2026-11-25 13:29:59 IST | BTCUSDT | LONG | LOSS | ₹-413.41 | -23.6572% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
+| 4 | 2026-11-06 13:29:59 IST | BTCUSDT | LONG | LOSS | ₹-1,607.24 | -6.7874% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule LADDER at 50.0%. |
+| 5 | 2026-11-04 01:29:59 IST | BTCUSDT | LONG | LOSS | ₹-894.06 | -3.4755% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
+| 6 | 2026-10-31 17:29:59 IST | BTCUSDT | LONG | LOSS | ₹-1,231.46 | -4.7147% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
+| 7 | 2026-10-23 17:29:59 IST | BTCUSDT | LONG | LOSS | ₹-126.08 | -0.4788% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
+| 8 | 2026-10-18 09:29:59 IST | BTCUSDT | LONG | PROFIT | ₹15.75 | 0.0600% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
+| 9 | 2026-10-14 05:29:59 IST | BTCUSDT | LONG | LOSS | ₹-765.79 | -1.5355% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
+| 10 | 2026-10-04 13:29:59 IST | BTCUSDT | LONG | PROFIT | ₹1,327.05 | 2.6738% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
+| 11 | 2026-09-27 09:29:59 IST | BTCUSDT | LONG | PROFIT | ₹275.88 | 0.5518% | A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY. |
 
 ## Full trade details
+
+### Trade 11 — LOSS — BTCUSDT
+
+- Trade ID: `SMC_BTCUSDT-11-1796270399999`
+- Strategy: **BTCUSDT SMC Clean Wave major swings**
+- Timeframe: **4h**
+- Direction: **LONG**
+- Entry time: **2026-10-15 01:29:59 IST**
+- Entry signal: **CONFIRMED_PIVOT_LOW_BUY**
+- Why entry was taken: A confirmed major pivot low generated the BUY side of the SMC major-swing strategy. Position size follows the configured restore/50%/12.5% ladder rules.
+- Entry price: **₹6,806,694.8008**
+- Quantity: **0.0018840744540874464**
+- Entry value/cost: **₹12,824.32**
+- Stop: **Not used — this strategy reduces/exits on confirmed opposite major swings.**
+- Target: **Not fixed — SELL decisions come from confirmed pivot-high signals.**
+- Exit time: **2026-12-03 09:29:59 IST**
+- Exit signal: **CONFIRMED_PIVOT_HIGH_SELL**
+- Why position was closed/reduced: A confirmed major pivot high generated a SELL. This realized slice used sizing rule RESTORE_LAST_BUY_QTY.
+- Exit price: **₹5,514,831.2192**
+- Exit value/proceeds: **₹10,390.35**
+- Gross P&L: **-**
+- Fees/charges: **₹0.00**
+- Net P&L: **₹-2,433.97**
+- Profit/Loss percentage: **-18.9793%**
+- Holding period: **49d 8h 0m**
+- Notes: SMC uses scale-in/scale-out sizing. This row is a realized SELL slice; exit ladder step=0, fraction=%. A position can remain partly open after this journal row.
 
 ### Trade 10 — LOSS — BTCUSDT
 
