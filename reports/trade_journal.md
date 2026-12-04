@@ -4,28 +4,55 @@ _This file is rebuilt automatically by the strategy workflow. A new closed trade
 
 ## Journal summary
 
-- Closed trade records: **11**
-- Profits / losses: **5 / 6**
-- Net realized P&L in journal: **₹6,964.82**
-- Average return per closed trade: **0.6705%**
+- Closed trade records: **12**
+- Profits / losses: **5 / 7**
+- Net realized P&L in journal: **₹5,949.04**
+- Average return per closed trade: **0.5355%**
 
 ## Quick history
 
 | # | Exit | Symbol | Direction | Result | Net P&L | Return | Exit reason |
 |---:|---|---|---|---|---:|---:|---|
-| 1 | 2026-11-25 12:59:59 IST | NIFTY | LONG | PROFIT | ₹1,581.75 | 1.5010% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9202519557216902%. |
-| 2 | 2026-11-17 13:29:59 IST | NIFTY | LONG | PROFIT | ₹163.35 | 0.1553% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.4318198966852646%. |
-| 3 | 2026-11-16 11:14:59 IST | NIFTY | LONG | PROFIT | ₹337.44 | 0.3217% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3779532733774077%. |
-| 4 | 2026-11-12 11:59:59 IST | NIFTY | LONG | PROFIT | ₹10,468.71 | 11.0881% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3535353768756438%. |
-| 5 | 2026-10-26 11:29:59 IST | NIFTY | LONG | LOSS | ₹-842.36 | -0.8843% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5195840986005615%. |
-| 6 | 2026-10-15 14:59:59 IST | NIFTY | LONG | PROFIT | ₹1,094.91 | 1.1628% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.347613231543536%. |
-| 7 | 2026-10-12 11:14:59 IST | NIFTY | LONG | LOSS | ₹-293.54 | -0.3108% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5439141675091492%. |
-| 8 | 2026-10-08 12:59:59 IST | NIFTY | LONG | LOSS | ₹-758.25 | -0.7964% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.470677960819207%. |
-| 9 | 2026-10-01 12:59:59 IST | NIFTY | LONG | LOSS | ₹-1,582.84 | -1.6352% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.088980101127616%. |
-| 10 | 2026-09-29 09:59:59 IST | NIFTY | LONG | LOSS | ₹-2,217.32 | -2.2394% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.8489888261905745%. |
-| 11 | 2026-09-24 12:44:59 IST | NIFTY | LONG | LOSS | ₹-987.03 | -0.9870% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.21702743149359446%. |
+| 1 | 2026-12-04 12:29:59 IST | NIFTY | LONG | LOSS | ₹-1,015.78 | -0.9496% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.40269891812581377%. |
+| 2 | 2026-11-25 12:59:59 IST | NIFTY | LONG | PROFIT | ₹1,581.75 | 1.5010% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9202519557216902%. |
+| 3 | 2026-11-17 13:29:59 IST | NIFTY | LONG | PROFIT | ₹163.35 | 0.1553% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.4318198966852646%. |
+| 4 | 2026-11-16 11:14:59 IST | NIFTY | LONG | PROFIT | ₹337.44 | 0.3217% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3779532733774077%. |
+| 5 | 2026-11-12 11:59:59 IST | NIFTY | LONG | PROFIT | ₹10,468.71 | 11.0881% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3535353768756438%. |
+| 6 | 2026-10-26 11:29:59 IST | NIFTY | LONG | LOSS | ₹-842.36 | -0.8843% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5195840986005615%. |
+| 7 | 2026-10-15 14:59:59 IST | NIFTY | LONG | PROFIT | ₹1,094.91 | 1.1628% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.347613231543536%. |
+| 8 | 2026-10-12 11:14:59 IST | NIFTY | LONG | LOSS | ₹-293.54 | -0.3108% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5439141675091492%. |
+| 9 | 2026-10-08 12:59:59 IST | NIFTY | LONG | LOSS | ₹-758.25 | -0.7964% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.470677960819207%. |
+| 10 | 2026-10-01 12:59:59 IST | NIFTY | LONG | LOSS | ₹-1,582.84 | -1.6352% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.088980101127616%. |
+| 11 | 2026-09-29 09:59:59 IST | NIFTY | LONG | LOSS | ₹-2,217.32 | -2.2394% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.8489888261905745%. |
+| 12 | 2026-09-24 12:44:59 IST | NIFTY | LONG | LOSS | ₹-987.03 | -0.9870% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.21702743149359446%. |
 
 ## Full trade details
+
+### Trade 12 — LOSS — NIFTY
+
+- Trade ID: `OB_NIFTY-12-1796024699999`
+- Strategy: **NIFTY Order Block**
+- Timeframe: **15m**
+- Direction: **LONG**
+- Entry time: **2026-11-30 13:14:59 IST**
+- Entry signal: **BULLISH_OB**
+- Why entry was taken: Confirmed bullish order block: the identified OB candle was the last down candle before 5 required up candles; entry executed at the confirmation-candle close. Detected move=0.3385790412015928%.
+- Entry price: **₹25,930.8008**
+- Quantity: **4.125011073407503**
+- Entry value/cost: **₹106,964.84**
+- Stop: **Not used — this strategy exits on a confirmed bearish order block.**
+- Target: **Not fixed — position remains open until a confirmed bearish order block.**
+- Exit time: **2026-12-04 12:29:59 IST**
+- Exit signal: **BEARISH_OB**
+- Why position was closed/reduced: Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.40269891812581377%.
+- Exit price: **₹25,684.5508**
+- Exit value/proceeds: **₹105,949.06**
+- Gross P&L: **₹-1,015.78**
+- Fees/charges: **₹0.00**
+- Net P&L: **₹-1,015.78**
+- Profit/Loss percentage: **-0.9496%**
+- Holding period: **3d 23h 15m**
+- Notes: Entry OB candle=2026-11-30 11:45:00 IST; exit OB candle=2026-12-04 11:00:00 IST; use_wicks=False; threshold=0.0%.
 
 ### Trade 11 — PROFIT — NIFTY
 
