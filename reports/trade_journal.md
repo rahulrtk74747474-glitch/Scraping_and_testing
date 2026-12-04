@@ -4,62 +4,89 @@ _This file is rebuilt automatically by the strategy workflow. A new closed trade
 
 ## Journal summary
 
-- Closed trade records: **45**
-- Profits / losses: **12 / 33**
-- Net realized P&L in journal: **₹-18,445.26**
-- Average return per closed trade: **-0.4415%**
+- Closed trade records: **46**
+- Profits / losses: **12 / 34**
+- Net realized P&L in journal: **₹-21,236.13**
+- Average return per closed trade: **-0.5063%**
 
 ## Quick history
 
 | # | Exit | Symbol | Direction | Result | Net P&L | Return | Exit reason |
 |---:|---|---|---|---|---:|---:|---|
-| 1 | 2026-12-03 03:14:59 IST | BTCUSDT | LONG | LOSS | ₹-1,126.54 | -1.3625% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9332737230356525%. |
-| 2 | 2026-12-02 14:59:59 IST | BTCUSDT | LONG | LOSS | ₹-737.87 | -0.8845% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.88301354252247%. |
-| 3 | 2026-12-01 19:29:59 IST | BTCUSDT | LONG | PROFIT | ₹123.89 | 0.1487% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9631961928064509%. |
-| 4 | 2026-11-30 17:44:59 IST | BTCUSDT | LONG | LOSS | ₹-287.63 | -0.3441% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.621172529313227%. |
-| 5 | 2026-11-29 14:14:59 IST | BTCUSDT | LONG | PROFIT | ₹597.81 | 0.7204% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.3043334487630456%. |
-| 6 | 2026-11-25 07:59:59 IST | BTCUSDT | LONG | LOSS | ₹-2,521.63 | -2.9490% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9304634652735905%. |
-| 7 | 2026-11-23 07:44:59 IST | BTCUSDT | LONG | PROFIT | ₹1,729.63 | 2.0646% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.8158910328431428%. |
-| 8 | 2026-11-22 06:59:59 IST | BTCUSDT | LONG | PROFIT | ₹1,613.72 | 1.9640% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3029395583350115%. |
-| 9 | 2026-11-20 07:59:59 IST | BTCUSDT | LONG | LOSS | ₹-3,461.04 | -4.0421% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.4339490209557948%. |
-| 10 | 2026-11-15 20:14:59 IST | BTCUSDT | LONG | LOSS | ₹-1,213.32 | -1.3972% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.4212701705152102%. |
-| 11 | 2026-11-15 11:44:59 IST | BTCUSDT | LONG | LOSS | ₹-875.40 | -0.9980% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.0501707882748972%. |
-| 12 | 2026-11-14 09:44:59 IST | BTCUSDT | LONG | LOSS | ₹-2,263.13 | -2.5153% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.5833749618251423%. |
-| 13 | 2026-11-13 20:29:59 IST | BTCUSDT | LONG | LOSS | ₹-182.06 | -0.2019% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.1521466680989638%. |
-| 14 | 2026-11-12 17:14:59 IST | BTCUSDT | LONG | LOSS | ₹-1,188.03 | -1.3006% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.825013594344759%. |
-| 15 | 2026-11-11 06:29:59 IST | BTCUSDT | LONG | LOSS | ₹-452.98 | -0.4935% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.39750148886980374%. |
-| 16 | 2026-11-07 21:29:59 IST | BTCUSDT | LONG | LOSS | ₹-784.03 | -0.8468% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.26066406867134295%. |
-| 17 | 2026-11-05 15:14:59 IST | BTCUSDT | LONG | LOSS | ₹-898.36 | -0.9610% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.35375947780550115%. |
-| 18 | 2026-11-04 06:14:59 IST | BTCUSDT | LONG | LOSS | ₹-194.29 | -0.2074% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.2940541425723522%. |
-| 19 | 2026-11-01 05:14:59 IST | BTCUSDT | LONG | LOSS | ₹-139.73 | -0.1489% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.19714973544292316%. |
-| 20 | 2026-10-31 18:44:59 IST | BTCUSDT | LONG | PROFIT | ₹601.21 | 0.6450% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.14723204907253837%. |
-| 21 | 2026-10-29 11:59:59 IST | BTCUSDT | LONG | LOSS | ₹-363.55 | -0.3885% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3885037787533555%. |
-| 22 | 2026-10-29 06:44:59 IST | BTCUSDT | LONG | LOSS | ₹-214.49 | -0.2287% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.44147350433654875%. |
-| 23 | 2026-10-28 06:29:59 IST | BTCUSDT | LONG | PROFIT | ₹443.11 | 0.4747% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.2504266221090452%. |
-| 24 | 2026-10-27 12:44:59 IST | BTCUSDT | LONG | LOSS | ₹-1,337.36 | -1.4124% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.4633968850966787%. |
-| 25 | 2026-10-26 19:14:59 IST | BTCUSDT | LONG | LOSS | ₹-583.58 | -0.6125% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9242293855440055%. |
-| 26 | 2026-10-26 07:14:59 IST | BTCUSDT | LONG | LOSS | ₹-1,173.22 | -1.2165% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9400563204121948%. |
-| 27 | 2026-10-24 20:14:59 IST | BTCUSDT | LONG | LOSS | ₹-829.64 | -0.8529% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.6638236240746701%. |
-| 28 | 2026-10-22 04:44:59 IST | BTCUSDT | LONG | PROFIT | ₹1,350.73 | 1.4081% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5441770521350512%. |
-| 29 | 2026-10-20 11:44:59 IST | BTCUSDT | LONG | LOSS | ₹-39.51 | -0.0412% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5393578867432539%. |
-| 30 | 2026-10-17 18:29:59 IST | BTCUSDT | LONG | LOSS | ₹-157.74 | -0.1641% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.09052151718278874%. |
-| 31 | 2026-10-16 19:14:59 IST | BTCUSDT | LONG | LOSS | ₹-465.02 | -0.4815% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.4302906863701744%. |
-| 32 | 2026-10-15 04:14:59 IST | BTCUSDT | LONG | LOSS | ₹-2,404.60 | -2.4291% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.45937210716508453%. |
-| 33 | 2026-10-13 14:59:59 IST | BTCUSDT | LONG | PROFIT | ₹1,188.71 | 1.2154% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.8546834901625265%. |
-| 34 | 2026-10-13 06:14:59 IST | BTCUSDT | LONG | LOSS | ₹-2,023.65 | -2.0272% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.8252459128264698%. |
-| 35 | 2026-10-12 18:44:59 IST | BTCUSDT | LONG | LOSS | ₹-1,626.02 | -1.6028% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9745361321684702%. |
-| 36 | 2026-10-07 14:29:59 IST | BTCUSDT | LONG | LOSS | ₹-1,553.00 | -1.5077% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.42398352363922986%. |
-| 37 | 2026-10-05 09:29:59 IST | BTCUSDT | LONG | PROFIT | ₹43.61 | 0.0424% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.6886782363902886%. |
-| 38 | 2026-10-04 06:59:59 IST | BTCUSDT | LONG | PROFIT | ₹116.97 | 0.1137% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.08551046256408874%. |
-| 39 | 2026-10-01 18:59:59 IST | BTCUSDT | LONG | LOSS | ₹-352.16 | -0.3413% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.6151130532907193%. |
-| 40 | 2026-10-01 12:59:59 IST | BTCUSDT | LONG | PROFIT | ₹87.42 | 0.0848% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.199061202348868%. |
-| 41 | 2026-09-30 08:59:59 IST | BTCUSDT | LONG | LOSS | ₹-749.78 | -0.7219% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.19718273756285076%. |
-| 42 | 2026-09-24 23:14:59 IST | BTCUSDT | LONG | LOSS | ₹-106.63 | -0.1026% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.6312486187636664%. |
-| 43 | 2026-09-24 05:44:59 IST | BTCUSDT | LONG | LOSS | ₹-110.92 | -0.1066% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.242434605863716%. |
-| 44 | 2026-09-22 06:44:59 IST | BTCUSDT | LONG | PROFIT | ₹5,288.06 | 5.3530% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9625836989147929%. |
-| 45 | 2026-09-20 16:29:59 IST | BTCUSDT | LONG | LOSS | ₹-1,213.22 | -1.2132% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.28853411460919437%. |
+| 1 | 2026-12-03 23:29:59 IST | BTCUSDT | LONG | LOSS | ₹-2,790.87 | -3.4221% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=2.953359392098531%. |
+| 2 | 2026-12-03 03:14:59 IST | BTCUSDT | LONG | LOSS | ₹-1,126.54 | -1.3625% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9332737230356525%. |
+| 3 | 2026-12-02 14:59:59 IST | BTCUSDT | LONG | LOSS | ₹-737.87 | -0.8845% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.88301354252247%. |
+| 4 | 2026-12-01 19:29:59 IST | BTCUSDT | LONG | PROFIT | ₹123.89 | 0.1487% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9631961928064509%. |
+| 5 | 2026-11-30 17:44:59 IST | BTCUSDT | LONG | LOSS | ₹-287.63 | -0.3441% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.621172529313227%. |
+| 6 | 2026-11-29 14:14:59 IST | BTCUSDT | LONG | PROFIT | ₹597.81 | 0.7204% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.3043334487630456%. |
+| 7 | 2026-11-25 07:59:59 IST | BTCUSDT | LONG | LOSS | ₹-2,521.63 | -2.9490% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9304634652735905%. |
+| 8 | 2026-11-23 07:44:59 IST | BTCUSDT | LONG | PROFIT | ₹1,729.63 | 2.0646% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.8158910328431428%. |
+| 9 | 2026-11-22 06:59:59 IST | BTCUSDT | LONG | PROFIT | ₹1,613.72 | 1.9640% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3029395583350115%. |
+| 10 | 2026-11-20 07:59:59 IST | BTCUSDT | LONG | LOSS | ₹-3,461.04 | -4.0421% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.4339490209557948%. |
+| 11 | 2026-11-15 20:14:59 IST | BTCUSDT | LONG | LOSS | ₹-1,213.32 | -1.3972% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.4212701705152102%. |
+| 12 | 2026-11-15 11:44:59 IST | BTCUSDT | LONG | LOSS | ₹-875.40 | -0.9980% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.0501707882748972%. |
+| 13 | 2026-11-14 09:44:59 IST | BTCUSDT | LONG | LOSS | ₹-2,263.13 | -2.5153% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.5833749618251423%. |
+| 14 | 2026-11-13 20:29:59 IST | BTCUSDT | LONG | LOSS | ₹-182.06 | -0.2019% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.1521466680989638%. |
+| 15 | 2026-11-12 17:14:59 IST | BTCUSDT | LONG | LOSS | ₹-1,188.03 | -1.3006% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.825013594344759%. |
+| 16 | 2026-11-11 06:29:59 IST | BTCUSDT | LONG | LOSS | ₹-452.98 | -0.4935% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.39750148886980374%. |
+| 17 | 2026-11-07 21:29:59 IST | BTCUSDT | LONG | LOSS | ₹-784.03 | -0.8468% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.26066406867134295%. |
+| 18 | 2026-11-05 15:14:59 IST | BTCUSDT | LONG | LOSS | ₹-898.36 | -0.9610% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.35375947780550115%. |
+| 19 | 2026-11-04 06:14:59 IST | BTCUSDT | LONG | LOSS | ₹-194.29 | -0.2074% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.2940541425723522%. |
+| 20 | 2026-11-01 05:14:59 IST | BTCUSDT | LONG | LOSS | ₹-139.73 | -0.1489% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.19714973544292316%. |
+| 21 | 2026-10-31 18:44:59 IST | BTCUSDT | LONG | PROFIT | ₹601.21 | 0.6450% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.14723204907253837%. |
+| 22 | 2026-10-29 11:59:59 IST | BTCUSDT | LONG | LOSS | ₹-363.55 | -0.3885% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3885037787533555%. |
+| 23 | 2026-10-29 06:44:59 IST | BTCUSDT | LONG | LOSS | ₹-214.49 | -0.2287% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.44147350433654875%. |
+| 24 | 2026-10-28 06:29:59 IST | BTCUSDT | LONG | PROFIT | ₹443.11 | 0.4747% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.2504266221090452%. |
+| 25 | 2026-10-27 12:44:59 IST | BTCUSDT | LONG | LOSS | ₹-1,337.36 | -1.4124% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.4633968850966787%. |
+| 26 | 2026-10-26 19:14:59 IST | BTCUSDT | LONG | LOSS | ₹-583.58 | -0.6125% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9242293855440055%. |
+| 27 | 2026-10-26 07:14:59 IST | BTCUSDT | LONG | LOSS | ₹-1,173.22 | -1.2165% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9400563204121948%. |
+| 28 | 2026-10-24 20:14:59 IST | BTCUSDT | LONG | LOSS | ₹-829.64 | -0.8529% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.6638236240746701%. |
+| 29 | 2026-10-22 04:44:59 IST | BTCUSDT | LONG | PROFIT | ₹1,350.73 | 1.4081% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5441770521350512%. |
+| 30 | 2026-10-20 11:44:59 IST | BTCUSDT | LONG | LOSS | ₹-39.51 | -0.0412% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5393578867432539%. |
+| 31 | 2026-10-17 18:29:59 IST | BTCUSDT | LONG | LOSS | ₹-157.74 | -0.1641% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.09052151718278874%. |
+| 32 | 2026-10-16 19:14:59 IST | BTCUSDT | LONG | LOSS | ₹-465.02 | -0.4815% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.4302906863701744%. |
+| 33 | 2026-10-15 04:14:59 IST | BTCUSDT | LONG | LOSS | ₹-2,404.60 | -2.4291% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.45937210716508453%. |
+| 34 | 2026-10-13 14:59:59 IST | BTCUSDT | LONG | PROFIT | ₹1,188.71 | 1.2154% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.8546834901625265%. |
+| 35 | 2026-10-13 06:14:59 IST | BTCUSDT | LONG | LOSS | ₹-2,023.65 | -2.0272% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.8252459128264698%. |
+| 36 | 2026-10-12 18:44:59 IST | BTCUSDT | LONG | LOSS | ₹-1,626.02 | -1.6028% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9745361321684702%. |
+| 37 | 2026-10-07 14:29:59 IST | BTCUSDT | LONG | LOSS | ₹-1,553.00 | -1.5077% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.42398352363922986%. |
+| 38 | 2026-10-05 09:29:59 IST | BTCUSDT | LONG | PROFIT | ₹43.61 | 0.0424% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.6886782363902886%. |
+| 39 | 2026-10-04 06:59:59 IST | BTCUSDT | LONG | PROFIT | ₹116.97 | 0.1137% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.08551046256408874%. |
+| 40 | 2026-10-01 18:59:59 IST | BTCUSDT | LONG | LOSS | ₹-352.16 | -0.3413% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.6151130532907193%. |
+| 41 | 2026-10-01 12:59:59 IST | BTCUSDT | LONG | PROFIT | ₹87.42 | 0.0848% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.199061202348868%. |
+| 42 | 2026-09-30 08:59:59 IST | BTCUSDT | LONG | LOSS | ₹-749.78 | -0.7219% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.19718273756285076%. |
+| 43 | 2026-09-24 23:14:59 IST | BTCUSDT | LONG | LOSS | ₹-106.63 | -0.1026% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.6312486187636664%. |
+| 44 | 2026-09-24 05:44:59 IST | BTCUSDT | LONG | LOSS | ₹-110.92 | -0.1066% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.242434605863716%. |
+| 45 | 2026-09-22 06:44:59 IST | BTCUSDT | LONG | PROFIT | ₹5,288.06 | 5.3530% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9625836989147929%. |
+| 46 | 2026-09-20 16:29:59 IST | BTCUSDT | LONG | LOSS | ₹-1,213.22 | -1.2132% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.28853411460919437%. |
 
 ## Full trade details
+
+### Trade 46 — LOSS — BTCUSDT
+
+- Trade ID: `OB_BTCUSDT-46-1796313599999`
+- Strategy: **BTCUSDT Order Block**
+- Timeframe: **15m**
+- Direction: **LONG**
+- Entry time: **2026-12-03 21:29:59 IST**
+- Entry signal: **BULLISH_OB**
+- Why entry was taken: Confirmed bullish order block: the identified OB candle was the last down candle before 5 required up candles; entry executed at the confirmation-candle close. Detected move=3.5335402029730774%.
+- Entry price: **₹5,083,634.6662**
+- Quantity: **0.016042603614528923**
+- Entry value/cost: **₹81,554.74**
+- Stop: **Not used — this strategy exits on a confirmed bearish order block.**
+- Target: **Not fixed — position remains open until a confirmed bearish order block.**
+- Exit time: **2026-12-03 23:29:59 IST**
+- Exit signal: **BEARISH_OB**
+- Why position was closed/reduced: Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=2.953359392098531%.
+- Exit price: **₹4,909,668.3028**
+- Exit value/proceeds: **₹78,763.86**
+- Gross P&L: **₹-2,790.87**
+- Fees/charges: **₹0.00**
+- Net P&L: **₹-2,790.87**
+- Profit/Loss percentage: **-3.4221%**
+- Holding period: **0d 2h 0m**
+- Notes: Entry OB candle=2026-12-03 20:00:00 IST; exit OB candle=2026-12-03 22:00:00 IST; use_wicks=False; threshold=0%.
 
 ### Trade 45 — LOSS — BTCUSDT
 
