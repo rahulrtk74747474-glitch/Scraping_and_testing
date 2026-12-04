@@ -4,25 +4,52 @@ _This file is rebuilt automatically by the strategy workflow. A new closed trade
 
 ## Journal summary
 
-- Closed trade records: **8**
-- Profits / losses: **2 / 6**
-- Net realized P&L in journal: **₹500.34**
-- Average return per closed trade: **0.0980%**
+- Closed trade records: **9**
+- Profits / losses: **2 / 7**
+- Net realized P&L in journal: **₹-14.79**
+- Average return per closed trade: **0.0302%**
 
 ## Quick history
 
 | # | Exit | Symbol | Direction | Result | Net P&L | Return | Exit reason |
 |---:|---|---|---|---|---:|---:|---|
-| 1 | 2026-11-23 10:14:59 IST | BANKNIFTY | LONG | PROFIT | ₹6,073.82 | 6.4323% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.9803506526869057%. |
-| 2 | 2026-10-30 13:59:59 IST | BANKNIFTY | LONG | LOSS | ₹-434.03 | -0.4575% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.6706548653048603%. |
-| 3 | 2026-10-30 09:59:59 IST | BANKNIFTY | LONG | LOSS | ₹-67.17 | -0.0708% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3576065376440999%. |
-| 4 | 2026-10-21 11:59:59 IST | BANKNIFTY | LONG | LOSS | ₹-711.88 | -0.7443% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9372852016626285%. |
-| 5 | 2026-10-13 11:14:59 IST | BANKNIFTY | LONG | LOSS | ₹-103.52 | -0.1081% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.2262905714685934%. |
-| 6 | 2026-10-12 11:14:59 IST | BANKNIFTY | LONG | LOSS | ₹-711.01 | -0.7372% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.6015973549678888%. |
-| 7 | 2026-10-05 10:44:59 IST | BANKNIFTY | LONG | PROFIT | ₹381.45 | 0.3970% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5986001995097735%. |
-| 8 | 2026-10-01 12:59:59 IST | BANKNIFTY | LONG | LOSS | ₹-3,927.32 | -3.9273% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.302167346725494%. |
+| 1 | 2026-12-04 12:14:59 IST | BANKNIFTY | LONG | LOSS | ₹-515.13 | -0.5126% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5125693060331514%. |
+| 2 | 2026-11-23 10:14:59 IST | BANKNIFTY | LONG | PROFIT | ₹6,073.82 | 6.4323% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.9803506526869057%. |
+| 3 | 2026-10-30 13:59:59 IST | BANKNIFTY | LONG | LOSS | ₹-434.03 | -0.4575% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.6706548653048603%. |
+| 4 | 2026-10-30 09:59:59 IST | BANKNIFTY | LONG | LOSS | ₹-67.17 | -0.0708% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3576065376440999%. |
+| 5 | 2026-10-21 11:59:59 IST | BANKNIFTY | LONG | LOSS | ₹-711.88 | -0.7443% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.9372852016626285%. |
+| 6 | 2026-10-13 11:14:59 IST | BANKNIFTY | LONG | LOSS | ₹-103.52 | -0.1081% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.2262905714685934%. |
+| 7 | 2026-10-12 11:14:59 IST | BANKNIFTY | LONG | LOSS | ₹-711.01 | -0.7372% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.6015973549678888%. |
+| 8 | 2026-10-05 10:44:59 IST | BANKNIFTY | LONG | PROFIT | ₹381.45 | 0.3970% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5986001995097735%. |
+| 9 | 2026-10-01 12:59:59 IST | BANKNIFTY | LONG | LOSS | ₹-3,927.32 | -3.9273% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.302167346725494%. |
 
 ## Full trade details
+
+### Trade 9 — LOSS — BANKNIFTY
+
+- Trade ID: `OB_BANKNIFTY-9-1796362199999`
+- Strategy: **BANKNIFTY Order Block**
+- Timeframe: **15m**
+- Direction: **LONG**
+- Entry time: **2026-12-04 10:59:59 IST**
+- Entry signal: **BULLISH_OB**
+- Why entry was taken: Confirmed bullish order block: the identified OB candle was the last down candle before 5 required up candles; entry executed at the confirmation-candle close. Detected move=2.035375858973023%.
+- Entry price: **₹64,312.9492**
+- Quantity: **1.5626765286115676**
+- Entry value/cost: **₹100,500.34**
+- Stop: **Not used — this strategy exits on a confirmed bearish order block.**
+- Target: **Not fixed — position remains open until a confirmed bearish order block.**
+- Exit time: **2026-12-04 12:14:59 IST**
+- Exit signal: **BEARISH_OB**
+- Why position was closed/reduced: Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5125693060331514%.
+- Exit price: **₹63,983.3008**
+- Exit value/proceeds: **₹99,985.20**
+- Gross P&L: **₹-515.13**
+- Fees/charges: **₹0.00**
+- Net P&L: **₹-515.13**
+- Profit/Loss percentage: **-0.5126%**
+- Holding period: **0d 1h 15m**
+- Notes: Entry OB candle=2026-12-04 09:30:00 IST; exit OB candle=2026-12-04 10:45:00 IST; use_wicks=False; threshold=0%.
 
 ### Trade 8 — PROFIT — BANKNIFTY
 
