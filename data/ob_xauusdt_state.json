@@ -1,37 +1,26 @@
 {
-  "cash_inr": 0.0,
-  "closed_trades": 30,
+  "cash_inr": 98449.82947176999,
+  "closed_trades": 31,
   "equity_peak_inr": 100000.0,
-  "last_processed_close_time": 1796304599999,
+  "last_processed_close_time": 1796372099999,
   "last_signal": {
-    "confirmed_close_time": 1796292899999,
-    "confirmed_price": 3740.699951171875,
-    "move_pct": 1.7296198587621523,
-    "ob_avg": 3678.1500244140625,
-    "ob_high": 3680.5,
-    "ob_low": 3675.800048828125,
-    "ob_open_time": 1796287500000,
-    "signal": "BULLISH_OB"
+    "confirmed_close_time": 1796363099999,
+    "confirmed_price": 3674.800048828125,
+    "move_pct": 1.0554644903574313,
+    "ob_avg": 3713.9000244140625,
+    "ob_high": 3714.800048828125,
+    "ob_low": 3713.0,
+    "ob_open_time": 1796357700000,
+    "signal": "BEARISH_OB"
   },
   "losses": 21,
   "max_drawdown_pct": 7.088604682750869,
-  "position": {
-    "entry_cost_inr": 94994.76029304773,
-    "entry_fee_inr": 0.0,
-    "entry_price_inr": 337945.1292811893,
-    "entry_price_quote": 3634.60009765625,
-    "entry_time": 1796152499999,
-    "ob_avg": 3624.5999755859375,
-    "ob_high": 3627.300048828125,
-    "ob_low": 3621.89990234375,
-    "ob_open_time": 1796147100000,
-    "qty": 0.2810952194964371
-  },
-  "realized_pnl_inr": -5005.23970695227,
+  "position": null,
+  "realized_pnl_inr": -1550.17052823001,
   "starting_capital_inr": 100000.0,
   "strategy": "Order Block Finder v4 logic",
   "symbol": "XAUUSDT",
   "timeframe": "15m",
   "version": 1,
-  "wins": 9
+  "wins": 10
 }
