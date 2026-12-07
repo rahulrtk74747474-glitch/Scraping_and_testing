@@ -1,26 +1,26 @@
 {
-  "cash_inr": 83415.17840056939,
-  "closed_trades": 47,
+  "cash_inr": 83714.16655317493,
+  "closed_trades": 48,
   "equity_peak_inr": 104845.20951983701,
-  "last_processed_close_time": 1796608799999,
+  "last_processed_close_time": 1796642099999,
   "last_signal": {
-    "confirmed_close_time": 1796597099999,
-    "confirmed_price": 45918.99,
-    "move_pct": 1.5577457342716765,
-    "ob_avg": 46622.305,
-    "ob_high": 46748.86,
-    "ob_low": 46495.75,
-    "ob_open_time": 1796591700000,
+    "confirmed_close_time": 1796639399999,
+    "confirmed_price": 47909.36,
+    "move_pct": 1.530500774756287,
+    "ob_avg": 48656.990000000005,
+    "ob_high": 48735.91,
+    "ob_low": 48578.07,
+    "ob_open_time": 1796634000000,
     "signal": "BEARISH_OB"
   },
   "losses": 34,
   "max_drawdown_pct": 24.876050302030396,
   "position": null,
-  "realized_pnl_inr": -16584.82159943061,
+  "realized_pnl_inr": -16285.833446825069,
   "starting_capital_inr": 100000.0,
   "strategy": "Order Block Finder v4 logic",
   "symbol": "BTCUSDT",
   "timeframe": "15m",
   "version": 1,
-  "wins": 13
+  "wins": 14
 }
