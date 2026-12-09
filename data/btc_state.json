@@ -1,26 +1,26 @@
 {
-  "balance": 94.40821328238759,
-  "closed_trades": 76,
+  "balance": 96.28030213916811,
+  "closed_trades": 77,
   "equity_peak": 101.38339266422605,
-  "last_processed_close_time": 1796738399999,
+  "last_processed_close_time": 1796777099999,
   "losses": 53,
   "max_drawdown_pct": 13.786366785557705,
   "open_position": {
-    "balance_before": 94.40821328238759,
-    "cycle": 1796711400000,
-    "dir": "short",
-    "entry": 47847.86,
-    "entry_fee": 0.09431389938300459,
-    "entry_notional": 94.3138993830046,
-    "entry_time": 1796732999999,
-    "qty": 0.0019711205346070776,
-    "stop": 48268.73,
-    "target": 46803.45
+    "balance_before": 96.28030213916811,
+    "cycle": 1796753700000,
+    "dir": "long",
+    "entry": 47328.08,
+    "entry_fee": 0.09618411802114697,
+    "entry_notional": 96.18411802114697,
+    "entry_time": 1796774399999,
+    "qty": 0.0020322843863758463,
+    "stop": 47083.65,
+    "target": 48221.03
   },
-  "realized_pnl": -5.591786717612394,
+  "realized_pnl": -3.71969786083187,
   "starting_capital": 100.0,
   "symbol": "BTCUSDT",
   "timeframe": "15m",
   "version": 1,
-  "wins": 23
+  "wins": 24
 }
