@@ -1,18 +1,18 @@
 {
   "buy_sequence_base_inr": 0.0,
   "buy_step": 0,
-  "cash_inr": 54515.115820514286,
+  "cash_inr": 79394.26477542146,
   "equity_peak_inr": 104442.77083489475,
-  "last_executed_notional_inr": 49839.087637831384,
-  "last_executed_qty": 1.91901372046963,
+  "last_executed_notional_inr": 24879.148954907174,
+  "last_executed_qty": 0.959506860234815,
   "last_executed_side": "SELL",
-  "last_processed_close_time": 1796723999999,
+  "last_processed_close_time": 1796810399999,
   "last_sequence_direction": "SELL",
   "last_signal": {
-    "confirmed_close_time": 1796719499999,
-    "confirmed_price": 25971.19921875,
-    "pivot_open_time": 1796709600000,
-    "pivot_price": 26142.05078125,
+    "confirmed_close_time": 1796799599999,
+    "confirmed_price": 25929.099609375,
+    "pivot_open_time": 1796789700000,
+    "pivot_price": 26041.849609375,
     "sig_sens": 10,
     "signal": "SELL"
   },
@@ -20,20 +20,20 @@
   "max_drawdown_pct": 2.8761784027160857,
   "position": {
     "avg_entry_price_inr": 25727.98530064846,
-    "cost_basis_inr": 49372.35679198535,
+    "cost_basis_inr": 24686.178395992676,
     "first_entry_time": 1790317799999,
     "last_buy_time": 1796635799999,
-    "last_sell_time": 1796719499999,
-    "qty": 1.91901372046963
+    "last_sell_time": 1796799599999,
+    "qty": 0.959506860234815
   },
-  "realized_pnl_inr": 3887.4726124996523,
-  "sell_executions": 36,
+  "realized_pnl_inr": 4080.44317141415,
+  "sell_executions": 37,
   "sell_sequence_base_qty": 0.0,
-  "sell_step": 0,
+  "sell_step": 1,
   "starting_capital_inr": 100000.0,
   "strategy": "SMC Clean Wave major swings",
   "symbol": "NIFTY",
   "timeframe": "15m",
   "version": 1,
-  "wins": 23
+  "wins": 24
 }
