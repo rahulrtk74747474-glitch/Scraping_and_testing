@@ -2,7 +2,7 @@
   "cash_inr": 0.0,
   "closed_trades": 9,
   "equity_peak_inr": 102523.27133950224,
-  "last_processed_close_time": 1796981399999,
+  "last_processed_close_time": 1796983199999,
   "last_signal": {
     "confirmed_close_time": 1796975099999,
     "confirmed_price": 64274.75,
