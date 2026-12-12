@@ -6,7 +6,7 @@
   "last_executed_notional_inr": 23217.207626328975,
   "last_executed_qty": 0.005356983168454089,
   "last_executed_side": "SELL",
-  "last_processed_close_time": 1797047999999,
+  "last_processed_close_time": 1797105599999,
   "last_sequence_direction": "SELL",
   "last_signal": {
     "confirmed_close_time": 1796990399999,
