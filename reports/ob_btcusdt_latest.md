@@ -1,31 +1,28 @@
 # BTCUSDT 15m Order-Block Paper Trader — Latest
 
 - Starting demo money: **₹100,000.00**
-- Current equity: **₹84,902.58**
-- Cash: **₹0.00**
-- Total P&L: **₹-15,097.42 (-15.10%)**
-- Realized P&L: **₹-16,794.43**
-- Unrealized P&L: **₹1,697.01**
-- Closed trades: **51** | Wins: **16** | Losses: **35** | Win rate: **31.37%**
+- Current equity: **₹84,474.25**
+- Cash: **₹84,474.25**
+- Total P&L: **₹-15,525.75 (-15.53%)**
+- Realized P&L: **₹-15,525.75**
+- Unrealized P&L: **₹0.00**
+- Closed trades: **52** | Wins: **17** | Losses: **35** | Win rate: **32.69%**
 - Max drawdown: **24.88%**
-- Latest source close: **47,897.340000 USDT**
+- Latest source close: **47,742.980000 USDT**
 - USD/INR used this run: **92.3180**
-- Last processed candle: `2026-12-13T02:14:59.999000+00:00`
+- Last processed candle: `2026-12-13T16:29:59.999000+00:00`
 
 ## Position
 
-- Status: **LONG / fully invested**
-- Entry time: `2026-12-11T10:14:59.999000+00:00`
-- Entry price: **46,939.980000 USDT**
-- Quantity (synthetic units): **0.0192009664**
+_Flat. Waiting for the next confirmed bullish order block._
 
 ## Latest detected order block
 
-- Signal: **BULLISH_OB**
-- Confirmation time: `2026-12-12T00:14:59.999000+00:00`
-- Original OB candle open time: `2026-12-11T22:45:00+00:00`
-- OB high / avg / low: **46821.030000 / 46799.755000 / 46778.480000**
-- Move used by indicator: **0.7795%**
+- Signal: **BEARISH_OB**
+- Confirmation time: `2026-12-13T10:44:59.999000+00:00`
+- Original OB candle open time: `2026-12-13T09:15:00+00:00`
+- OB high / avg / low: **48319.320000 / 48261.565000 / 48203.810000**
+- Move used by indicator: **1.3339%**
 
 ## Rules mirrored from the supplied Pine indicator
 
