@@ -1,33 +1,33 @@
 {
   "buy_sequence_base_inr": 0.0,
   "buy_step": 0,
-  "cash_inr": 32515.18724525767,
+  "cash_inr": 64610.196383959046,
   "equity_peak_inr": 109431.17540379216,
-  "last_executed_notional_inr": 32177.805883510286,
+  "last_executed_notional_inr": 32095.00913870137,
   "last_executed_qty": 0.5013474306041531,
-  "last_executed_side": "BUY",
-  "last_processed_close_time": 1797242399999,
-  "last_sequence_direction": "BUY",
+  "last_executed_side": "SELL",
+  "last_processed_close_time": 1797321599999,
+  "last_sequence_direction": "SELL",
   "last_signal": {
-    "confirmed_close_time": 1797240599999,
-    "confirmed_price": 64182.6484375,
-    "pivot_open_time": 1797230700000,
-    "pivot_price": 63900.05078125,
+    "confirmed_close_time": 1797316199999,
+    "confirmed_price": 64017.5,
+    "pivot_open_time": 1797306300000,
+    "pivot_price": 64840.0,
     "sig_sens": 10,
-    "signal": "BUY"
+    "signal": "SELL"
   },
   "losses": 16,
   "max_drawdown_pct": 2.7626287777298972,
   "position": {
     "avg_entry_price_inr": 63982.70981990384,
-    "cost_basis_inr": 76122.00112201556,
+    "cost_basis_inr": 44044.433950715655,
     "first_entry_time": 1790233199999,
     "last_buy_time": 1797240599999,
-    "last_sell_time": 1797229799999,
-    "qty": 1.1897276832488175
+    "last_sell_time": 1797316199999,
+    "qty": 0.6883802526446644
   },
-  "realized_pnl_inr": 8637.188367273151,
-  "sell_executions": 47,
+  "realized_pnl_inr": 8654.630334674619,
+  "sell_executions": 48,
   "sell_sequence_base_qty": 0.0,
   "sell_step": 0,
   "starting_capital_inr": 100000.0,
@@ -35,5 +35,5 @@
   "symbol": "BANKNIFTY",
   "timeframe": "15m",
   "version": 1,
-  "wins": 31
+  "wins": 32
 }
