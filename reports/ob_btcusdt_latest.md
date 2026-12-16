@@ -8,9 +8,9 @@
 - Unrealized P&L: **₹0.00**
 - Closed trades: **53** | Wins: **17** | Losses: **36** | Win rate: **32.08%**
 - Max drawdown: **24.88%**
-- Latest source close: **44,974.210000 USDT**
-- USD/INR used this run: **91.9800**
-- Last processed candle: `2026-12-15T22:44:59.999000+00:00`
+- Latest source close: **43,821.000000 USDT**
+- USD/INR used this run: **92.0800**
+- Last processed candle: `2026-12-16T09:59:59.999000+00:00`
 
 ## Position
 
@@ -19,10 +19,10 @@ _Flat. Waiting for the next confirmed bullish order block._
 ## Latest detected order block
 
 - Signal: **BEARISH_OB**
-- Confirmation time: `2026-12-15T14:59:59.999000+00:00`
-- Original OB candle open time: `2026-12-15T13:30:00+00:00`
-- OB high / avg / low: **45968.590000 / 45891.880000 / 45815.170000**
-- Move used by indicator: **1.7466%**
+- Confirmation time: `2026-12-16T06:14:59.999000+00:00`
+- Original OB candle open time: `2026-12-16T04:45:00+00:00`
+- OB high / avg / low: **45067.560000 / 45004.855000 / 44942.150000**
+- Move used by indicator: **0.7327%**
 
 ## Rules mirrored from the supplied Pine indicator
 
