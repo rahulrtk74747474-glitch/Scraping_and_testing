@@ -1,12 +1,12 @@
 # NIFTY 15m SMC Major-Swing Paper Trader — Latest
 
 - Starting demo money: **₹100,000.00**
-- Current equity: **₹103,964.36**
+- Current equity: **₹104,054.46**
 - Cash: **₹54,807.67**
-- Total P&L: **₹3,964.36 (3.96%)**
-- Realized / unrealized: **₹4,224.36 / ₹-260.00**
+- Total P&L: **₹4,054.46 (4.05%)**
+- Realized / unrealized: **₹4,224.36 / ₹-169.90**
 - Max drawdown: **2.88%**
-- Last processed candle: **2026-12-17T09:29:59.999000+00:00**
+- Last processed candle: **2026-12-17T09:59:59.999000+00:00**
 - Next same-side size: **50.000000% of current cash unless a SELL reverses first**
 
 ## Position
