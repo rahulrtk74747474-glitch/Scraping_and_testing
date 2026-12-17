@@ -1,16 +1,16 @@
 # BANKNIFTY 15m Order-Block Paper Trader — Latest
 
 - Starting demo money: **₹100,000.00**
-- Current equity: **₹99,598.31**
+- Current equity: **₹99,790.56**
 - Cash: **₹0.00**
-- Total P&L: **₹-401.69 (-0.40%)**
+- Total P&L: **₹-209.44 (-0.21%)**
 - Realized P&L: **₹-532.53**
-- Unrealized P&L: **₹130.83**
+- Unrealized P&L: **₹323.09**
 - Closed trades: **10** | Wins: **2** | Losses: **8** | Win rate: **20.00%**
 - Max drawdown: **5.66%**
-- Latest source close: **63,487.449219 INR**
+- Latest source close: **63,610.000000 INR**
 - Quote currency: **INR**
-- Last processed candle: `2026-12-17T09:29:59.999000+00:00`
+- Last processed candle: `2026-12-17T09:59:59.999000+00:00`
 
 ## Position
 
