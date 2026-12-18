@@ -1,12 +1,12 @@
 # BANKNIFTY 15m SMC Major-Swing Paper Trader — Latest
 
 - Starting demo money: **₹100,000.00**
-- Current equity: **₹108,507.57**
+- Current equity: **₹108,637.96**
 - Cash: **₹32,513.06**
-- Total P&L: **₹8,507.57 (8.51%)**
-- Realized / unrealized: **₹8,312.14 / ₹195.43**
+- Total P&L: **₹8,637.96 (8.64%)**
+- Realized / unrealized: **₹8,312.14 / ₹325.82**
 - Max drawdown: **2.76%**
-- Last processed candle: **2026-12-18T08:44:59.999000+00:00**
+- Last processed candle: **2026-12-18T09:59:59.999000+00:00**
 - Next same-side size: **50.000000% of current position unless a BUY reverses first**
 
 ## Position
