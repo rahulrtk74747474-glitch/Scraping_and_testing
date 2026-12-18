@@ -1,16 +1,16 @@
 # BANKNIFTY 15m Order-Block Paper Trader — Latest
 
 - Starting demo money: **₹100,000.00**
-- Current equity: **₹99,531.24**
+- Current equity: **₹100,379.09**
 - Cash: **₹0.00**
-- Total P&L: **₹-468.76 (-0.47%)**
+- Total P&L: **₹379.09 (0.38%)**
 - Realized P&L: **₹-532.53**
-- Unrealized P&L: **₹63.77**
+- Unrealized P&L: **₹911.62**
 - Closed trades: **10** | Wins: **2** | Losses: **8** | Win rate: **20.00%**
 - Max drawdown: **5.66%**
-- Latest source close: **63,444.699219 INR**
+- Latest source close: **63,985.148438 INR**
 - Quote currency: **INR**
-- Last processed candle: `2026-12-18T04:59:59.999000+00:00`
+- Last processed candle: `2026-12-18T09:59:59.999000+00:00`
 
 ## Position
 
@@ -22,10 +22,10 @@
 ## Latest detected order block
 
 - Signal: **BULLISH_OB**
-- Confirmation time: `2026-12-17T07:14:59.999000+00:00`
-- Original OB candle open time: `2026-12-17T05:45:00+00:00`
-- OB high / avg / low: **63365.601562 / 63329.900391 / 63294.199219**
-- Move used by indicator: **0.3798%**
+- Confirmation time: `2026-12-18T05:29:59.999000+00:00`
+- Original OB candle open time: `2026-12-18T04:00:00+00:00`
+- OB high / avg / low: **63362.898438 / 63310.648438 / 63258.398438**
+- Move used by indicator: **0.5072%**
 
 ## Rules mirrored from the supplied Pine indicator
 
