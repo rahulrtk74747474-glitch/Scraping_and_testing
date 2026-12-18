@@ -8,9 +8,9 @@
 - Unrealized P&L: **₹0.00**
 - Closed trades: **36** | Wins: **12** | Losses: **24** | Win rate: **33.33%**
 - Max drawdown: **7.09%**
-- Latest source close: **3,672.000000 USD**
-- USD/INR used this run: **92.3100**
-- Last processed candle: `2026-12-18T10:59:59.999000+00:00`
+- Latest source close: **3,668.500000 USD**
+- USD/INR used this run: **92.2950**
+- Last processed candle: `2026-12-18T20:59:59.999000+00:00`
 
 ## Position
 
