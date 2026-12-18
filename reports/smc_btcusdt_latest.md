@@ -1,12 +1,12 @@
 # BTCUSDT 4h SMC Major-Swing Paper Trader — Latest
 
 - Starting demo money: **₹100,000.00**
-- Current equity: **₹64,487.53**
+- Current equity: **₹65,721.18**
 - Cash: **₹20,449.57**
-- Total P&L: **₹-35,512.47 (-35.51%)**
-- Realized / unrealized: **₹-28,216.64 / ₹-7,295.83**
+- Total P&L: **₹-34,278.82 (-34.28%)**
+- Realized / unrealized: **₹-28,216.64 / ₹-6,062.18**
 - Max drawdown: **38.67%**
-- Last processed candle: **2026-12-18T11:59:59.999000+00:00**
+- Last processed candle: **2026-12-18T19:59:59.999000+00:00**
 - Next same-side size: **50.000000% of current cash unless a SELL reverses first**
 
 ## Position
