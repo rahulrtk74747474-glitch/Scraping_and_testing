@@ -1,16 +1,16 @@
 # BTCUSDT 15m Order-Block Paper Trader — Latest
 
 - Starting demo money: **₹100,000.00**
-- Current equity: **₹80,524.84**
+- Current equity: **₹79,564.54**
 - Cash: **₹0.00**
-- Total P&L: **₹-19,475.16 (-19.48%)**
+- Total P&L: **₹-20,435.46 (-20.44%)**
 - Realized P&L: **₹-19,101.10**
-- Unrealized P&L: **₹-374.06**
+- Unrealized P&L: **₹-1,334.36**
 - Closed trades: **54** | Wins: **17** | Losses: **37** | Win rate: **31.48%**
 - Max drawdown: **24.88%**
-- Latest source close: **46,908.280000 USDT**
+- Latest source close: **46,348.870000 USDT**
 - USD/INR used this run: **92.2950**
-- Last processed candle: `2026-12-20T00:29:59.999000+00:00`
+- Last processed candle: `2026-12-20T05:29:59.999000+00:00`
 
 ## Position
 
