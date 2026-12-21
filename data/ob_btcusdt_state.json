@@ -2,7 +2,7 @@
   "cash_inr": 0.0,
   "closed_trades": 55,
   "equity_peak_inr": 104845.20951983701,
-  "last_processed_close_time": 1797809399999,
+  "last_processed_close_time": 1797820199999,
   "last_signal": {
     "confirmed_close_time": 1797795899999,
     "confirmed_price": 46902.53,
@@ -14,7 +14,7 @@
     "signal": "BULLISH_OB"
   },
   "losses": 38,
-  "max_drawdown_pct": 25.095407931106205,
+  "max_drawdown_pct": 25.619468210125877,
   "position": {
     "entry_cost_inr": 79482.75449165094,
     "entry_fee_inr": 0.0,
