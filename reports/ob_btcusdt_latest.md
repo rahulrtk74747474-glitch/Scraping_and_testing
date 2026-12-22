@@ -1,16 +1,16 @@
 # BTCUSDT 15m Order-Block Paper Trader — Latest
 
 - Starting demo money: **₹100,000.00**
-- Current equity: **₹76,556.91**
+- Current equity: **₹77,130.66**
 - Cash: **₹0.00**
-- Total P&L: **₹-23,443.09 (-23.44%)**
+- Total P&L: **₹-22,869.34 (-22.87%)**
 - Realized P&L: **₹-23,968.09**
-- Unrealized P&L: **₹525.00**
+- Unrealized P&L: **₹1,098.75**
 - Closed trades: **56** | Wins: **17** | Losses: **39** | Win rate: **30.36%**
 - Max drawdown: **27.92%**
-- Latest source close: **45,268.430000 USDT**
-- USD/INR used this run: **92.6875**
-- Last processed candle: `2026-12-22T08:29:59.999000+00:00`
+- Latest source close: **45,562.220000 USDT**
+- USD/INR used this run: **92.7800**
+- Last processed candle: `2026-12-22T15:59:59.999000+00:00`
 
 ## Position
 
@@ -22,10 +22,10 @@
 ## Latest detected order block
 
 - Signal: **BULLISH_OB**
-- Confirmation time: `2026-12-21T22:44:59.999000+00:00`
-- Original OB candle open time: `2026-12-21T21:15:00+00:00`
-- OB high / avg / low: **44900.000000 / 44861.915000 / 44823.830000**
-- Move used by indicator: **0.6549%**
+- Confirmation time: `2026-12-22T09:29:59.999000+00:00`
+- Original OB candle open time: `2026-12-22T08:00:00+00:00`
+- OB high / avg / low: **44957.140000 / 44896.615000 / 44836.090000**
+- Move used by indicator: **1.5547%**
 
 ## Rules mirrored from the supplied Pine indicator
 
