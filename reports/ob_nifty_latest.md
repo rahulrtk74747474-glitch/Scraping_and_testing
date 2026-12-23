@@ -1,16 +1,16 @@
 # NIFTY 15m Order-Block Paper Trader — Latest
 
 - Starting demo money: **₹100,000.00**
-- Current equity: **₹103,162.33**
+- Current equity: **₹103,595.06**
 - Cash: **₹0.00**
-- Total P&L: **₹3,162.33 (3.16%)**
+- Total P&L: **₹3,595.06 (3.60%)**
 - Realized P&L: **₹3,276.26**
-- Unrealized P&L: **₹-113.93**
+- Unrealized P&L: **₹318.80**
 - Closed trades: **15** | Wins: **5** | Losses: **10** | Win rate: **33.33%**
 - Max drawdown: **6.37%**
-- Latest source close: **25,353.599609 INR**
+- Latest source close: **25,459.949219 INR**
 - Quote currency: **INR**
-- Last processed candle: `2026-12-23T06:44:59.999000+00:00`
+- Last processed candle: `2026-12-23T09:59:59.999000+00:00`
 
 ## Position
 
