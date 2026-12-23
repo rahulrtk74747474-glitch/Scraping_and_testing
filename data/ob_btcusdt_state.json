@@ -1,37 +1,26 @@
 {
-  "cash_inr": 0.0,
-  "closed_trades": 56,
+  "cash_inr": 80024.30460586585,
+  "closed_trades": 57,
   "equity_peak_inr": 104845.20951983701,
-  "last_processed_close_time": 1797989399999,
+  "last_processed_close_time": 1798011899999,
   "last_signal": {
-    "confirmed_close_time": 1797971399999,
-    "confirmed_price": 46602.51,
-    "move_pct": 3.073982785360217,
-    "ob_avg": 45250.76,
-    "ob_high": 45313.47,
-    "ob_low": 45188.05,
-    "ob_open_time": 1797966000000,
-    "signal": "BULLISH_OB"
+    "confirmed_close_time": 1797991199999,
+    "confirmed_price": 47237.17,
+    "move_pct": 0.8247533067394536,
+    "ob_avg": 47634.35,
+    "ob_high": 47670.0,
+    "ob_low": 47598.7,
+    "ob_open_time": 1797985800000,
+    "signal": "BEARISH_OB"
   },
   "losses": 39,
   "max_drawdown_pct": 27.919956619292424,
-  "position": {
-    "entry_cost_inr": 76031.90887989427,
-    "entry_fee_inr": 0.0,
-    "entry_price_inr": 4167044.015137482,
-    "entry_price_quote": 45117.41,
-    "entry_time": 1797893099999,
-    "ob_avg": 44861.915,
-    "ob_high": 44900.0,
-    "ob_low": 44823.83,
-    "ob_open_time": 1797887700000,
-    "qty": 0.018246005706610172
-  },
-  "realized_pnl_inr": -23968.09112010573,
+  "position": null,
+  "realized_pnl_inr": -19975.69539413415,
   "starting_capital_inr": 100000.0,
   "strategy": "Order Block Finder v4 logic",
   "symbol": "BTCUSDT",
   "timeframe": "15m",
   "version": 1,
-  "wins": 17
+  "wins": 18
 }
