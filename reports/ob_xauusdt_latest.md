@@ -1,16 +1,16 @@
 # XAUUSDT 15m Order-Block Paper Trader — Latest
 
 - Starting demo money: **₹100,000.00**
-- Current equity: **₹97,819.96**
+- Current equity: **₹97,407.40**
 - Cash: **₹0.00**
-- Total P&L: **₹-2,180.04 (-2.18%)**
+- Total P&L: **₹-2,592.60 (-2.59%)**
 - Realized P&L: **₹-2,241.56**
-- Unrealized P&L: **₹61.51**
+- Unrealized P&L: **₹-351.05**
 - Closed trades: **38** | Wins: **13** | Losses: **25** | Win rate: **34.21%**
 - Max drawdown: **7.09%**
-- Latest source close: **3,657.500000 USD**
-- USD/INR used this run: **92.9500**
-- Last processed candle: `2026-12-24T04:59:59.999000+00:00`
+- Latest source close: **3,646.899902 USD**
+- USD/INR used this run: **92.8270**
+- Last processed candle: `2026-12-24T16:44:59.999000+00:00`
 
 ## Position
 
