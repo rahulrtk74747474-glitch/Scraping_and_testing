@@ -4,56 +4,83 @@ _This file is rebuilt automatically by the strategy workflow. A new closed trade
 
 ## Journal summary
 
-- Closed trade records: **39**
-- Profits / losses: **13 / 26**
-- Net realized P&L in journal: **₹-2,773.29**
-- Average return per closed trade: **-0.0661%**
+- Closed trade records: **40**
+- Profits / losses: **13 / 27**
+- Net realized P&L in journal: **₹-3,133.80**
+- Average return per closed trade: **-0.0737%**
 
 ## Quick history
 
 | # | Exit | Symbol | Direction | Result | Net P&L | Return | Exit reason |
 |---:|---|---|---|---|---:|---:|---|
-| 1 | 2026-12-28 05:29:59 IST | XAUUSDT | LONG | LOSS | ₹-531.75 | -0.5439% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3262034633703399%. |
-| 2 | 2026-12-24 05:59:59 IST | XAUUSDT | LONG | PROFIT | ₹277.05 | 0.2842% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.28824773219716043%. |
-| 3 | 2026-12-23 09:29:59 IST | XAUUSDT | LONG | LOSS | ₹-323.13 | -0.3304% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.36991780877312996%. |
-| 4 | 2026-12-18 08:29:59 IST | XAUUSDT | LONG | LOSS | ₹-19.10 | -0.0195% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.8047210300429184%. |
-| 5 | 2026-12-16 14:14:59 IST | XAUUSDT | LONG | LOSS | ₹-135.17 | -0.1380% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5262163763105916%. |
-| 6 | 2026-12-14 06:59:59 IST | XAUUSDT | LONG | PROFIT | ₹118.75 | 0.1214% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.4407534567357447%. |
-| 7 | 2026-12-10 06:29:59 IST | XAUUSDT | LONG | PROFIT | ₹183.44 | 0.1878% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5387218033702409%. |
-| 8 | 2026-12-08 14:44:59 IST | XAUUSDT | LONG | LOSS | ₹-793.22 | -0.8057% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.23643767240246943%. |
-| 9 | 2026-12-04 02:29:59 IST | XAUUSDT | LONG | PROFIT | ₹3,455.07 | 3.6371% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.528094641367203%. |
-| 10 | 2026-11-30 19:14:59 IST | XAUUSDT | LONG | PROFIT | ₹3,054.28 | 3.3220% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5844455999503583%. |
-| 11 | 2026-11-25 19:29:59 IST | XAUUSDT | LONG | LOSS | ₹-2,282.51 | -2.4225% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.3264643744666644%. |
-| 12 | 2026-11-24 19:29:59 IST | XAUUSDT | LONG | LOSS | ₹-370.50 | -0.3917% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.7934084377144818%. |
-| 13 | 2026-11-12 17:44:59 IST | XAUUSDT | LONG | LOSS | ₹-57.49 | -0.0607% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.25509834411458726%. |
-| 14 | 2026-11-10 13:29:59 IST | XAUUSDT | LONG | LOSS | ₹-764.57 | -0.8013% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.2203360073867005%. |
-| 15 | 2026-11-09 22:59:59 IST | XAUUSDT | LONG | LOSS | ₹-169.30 | -0.1771% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5366915084460594%. |
-| 16 | 2026-11-09 12:44:59 IST | XAUUSDT | LONG | PROFIT | ₹581.61 | 0.6122% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.48896674955186914%. |
-| 17 | 2026-11-06 15:59:59 IST | XAUUSDT | LONG | LOSS | ₹-128.19 | -0.1348% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.2862163274162369%. |
-| 18 | 2026-11-05 23:44:59 IST | XAUUSDT | LONG | LOSS | ₹-758.62 | -0.7911% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5897257364048338%. |
-| 19 | 2026-11-05 11:29:59 IST | XAUUSDT | LONG | PROFIT | ₹2,059.89 | 2.1953% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.7007850127934979%. |
-| 20 | 2026-11-04 08:29:59 IST | XAUUSDT | LONG | PROFIT | ₹24.64 | 0.0263% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5820863715824619%. |
-| 21 | 2026-11-04 00:59:59 IST | XAUUSDT | LONG | PROFIT | ₹340.63 | 0.3645% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.2281947261663286%. |
-| 22 | 2026-10-29 04:29:59 IST | XAUUSDT | LONG | PROFIT | ₹86.31 | 0.0924% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.4823926474443341%. |
-| 23 | 2026-10-28 10:29:59 IST | XAUUSDT | LONG | LOSS | ₹-193.05 | -0.2063% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.22172949002217296%. |
-| 24 | 2026-10-27 10:59:59 IST | XAUUSDT | LONG | LOSS | ₹-540.91 | -0.5747% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.4312243455700124%. |
-| 25 | 2026-10-26 19:14:59 IST | XAUUSDT | LONG | LOSS | ₹-485.31 | -0.5130% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5130226690345163%. |
-| 26 | 2026-10-23 19:59:59 IST | XAUUSDT | LONG | LOSS | ₹-1,180.89 | -1.2329% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.376298929318724%. |
-| 27 | 2026-10-22 04:44:59 IST | XAUUSDT | LONG | LOSS | ₹-272.66 | -0.2839% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3485995912970309%. |
-| 28 | 2026-10-21 05:14:59 IST | XAUUSDT | LONG | LOSS | ₹-363.44 | -0.3770% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3736380379153625%. |
-| 29 | 2026-10-16 21:14:59 IST | XAUUSDT | LONG | LOSS | ₹-21.55 | -0.0223% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5784550162440151%. |
-| 30 | 2026-10-15 16:14:59 IST | XAUUSDT | LONG | PROFIT | ₹127.92 | 0.1328% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.13157894736842105%. |
-| 31 | 2026-10-13 21:29:59 IST | XAUUSDT | LONG | LOSS | ₹-320.56 | -0.3317% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.21949532269109354%. |
-| 32 | 2026-10-09 16:44:59 IST | XAUUSDT | LONG | PROFIT | ₹1,028.76 | 1.0761% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.1804820151092377%. |
-| 33 | 2026-10-07 10:29:59 IST | XAUUSDT | LONG | LOSS | ₹-639.04 | -0.6640% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.2492785796680249%. |
-| 34 | 2026-10-02 21:29:59 IST | XAUUSDT | LONG | LOSS | ₹-1,143.91 | -1.1746% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.1770020651175557%. |
-| 35 | 2026-09-30 06:44:59 IST | XAUUSDT | LONG | PROFIT | ₹604.99 | 0.6251% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.301169313685053%. |
-| 36 | 2026-09-28 06:44:59 IST | XAUUSDT | LONG | LOSS | ₹-1,464.07 | -1.4903% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.8778511259540704%. |
-| 37 | 2026-09-25 08:59:59 IST | XAUUSDT | LONG | LOSS | ₹-320.72 | -0.3254% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.2820545992679788%. |
-| 38 | 2026-09-24 23:14:59 IST | XAUUSDT | LONG | LOSS | ₹-683.73 | -0.6889% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.38738331693043265%. |
-| 39 | 2026-09-23 10:59:59 IST | XAUUSDT | LONG | LOSS | ₹-753.24 | -0.7532% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.11179079269419598%. |
+| 1 | 2026-12-28 17:44:59 IST | XAUUSDT | LONG | LOSS | ₹-360.51 | -0.3708% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.17987104872644824%. |
+| 2 | 2026-12-28 05:29:59 IST | XAUUSDT | LONG | LOSS | ₹-531.75 | -0.5439% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3262034633703399%. |
+| 3 | 2026-12-24 05:59:59 IST | XAUUSDT | LONG | PROFIT | ₹277.05 | 0.2842% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.28824773219716043%. |
+| 4 | 2026-12-23 09:29:59 IST | XAUUSDT | LONG | LOSS | ₹-323.13 | -0.3304% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.36991780877312996%. |
+| 5 | 2026-12-18 08:29:59 IST | XAUUSDT | LONG | LOSS | ₹-19.10 | -0.0195% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.8047210300429184%. |
+| 6 | 2026-12-16 14:14:59 IST | XAUUSDT | LONG | LOSS | ₹-135.17 | -0.1380% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5262163763105916%. |
+| 7 | 2026-12-14 06:59:59 IST | XAUUSDT | LONG | PROFIT | ₹118.75 | 0.1214% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.4407534567357447%. |
+| 8 | 2026-12-10 06:29:59 IST | XAUUSDT | LONG | PROFIT | ₹183.44 | 0.1878% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5387218033702409%. |
+| 9 | 2026-12-08 14:44:59 IST | XAUUSDT | LONG | LOSS | ₹-793.22 | -0.8057% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.23643767240246943%. |
+| 10 | 2026-12-04 02:29:59 IST | XAUUSDT | LONG | PROFIT | ₹3,455.07 | 3.6371% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.528094641367203%. |
+| 11 | 2026-11-30 19:14:59 IST | XAUUSDT | LONG | PROFIT | ₹3,054.28 | 3.3220% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5844455999503583%. |
+| 12 | 2026-11-25 19:29:59 IST | XAUUSDT | LONG | LOSS | ₹-2,282.51 | -2.4225% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.3264643744666644%. |
+| 13 | 2026-11-24 19:29:59 IST | XAUUSDT | LONG | LOSS | ₹-370.50 | -0.3917% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.7934084377144818%. |
+| 14 | 2026-11-12 17:44:59 IST | XAUUSDT | LONG | LOSS | ₹-57.49 | -0.0607% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.25509834411458726%. |
+| 15 | 2026-11-10 13:29:59 IST | XAUUSDT | LONG | LOSS | ₹-764.57 | -0.8013% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.2203360073867005%. |
+| 16 | 2026-11-09 22:59:59 IST | XAUUSDT | LONG | LOSS | ₹-169.30 | -0.1771% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5366915084460594%. |
+| 17 | 2026-11-09 12:44:59 IST | XAUUSDT | LONG | PROFIT | ₹581.61 | 0.6122% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.48896674955186914%. |
+| 18 | 2026-11-06 15:59:59 IST | XAUUSDT | LONG | LOSS | ₹-128.19 | -0.1348% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.2862163274162369%. |
+| 19 | 2026-11-05 23:44:59 IST | XAUUSDT | LONG | LOSS | ₹-758.62 | -0.7911% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5897257364048338%. |
+| 20 | 2026-11-05 11:29:59 IST | XAUUSDT | LONG | PROFIT | ₹2,059.89 | 2.1953% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.7007850127934979%. |
+| 21 | 2026-11-04 08:29:59 IST | XAUUSDT | LONG | PROFIT | ₹24.64 | 0.0263% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5820863715824619%. |
+| 22 | 2026-11-04 00:59:59 IST | XAUUSDT | LONG | PROFIT | ₹340.63 | 0.3645% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.2281947261663286%. |
+| 23 | 2026-10-29 04:29:59 IST | XAUUSDT | LONG | PROFIT | ₹86.31 | 0.0924% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.4823926474443341%. |
+| 24 | 2026-10-28 10:29:59 IST | XAUUSDT | LONG | LOSS | ₹-193.05 | -0.2063% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.22172949002217296%. |
+| 25 | 2026-10-27 10:59:59 IST | XAUUSDT | LONG | LOSS | ₹-540.91 | -0.5747% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.4312243455700124%. |
+| 26 | 2026-10-26 19:14:59 IST | XAUUSDT | LONG | LOSS | ₹-485.31 | -0.5130% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5130226690345163%. |
+| 27 | 2026-10-23 19:59:59 IST | XAUUSDT | LONG | LOSS | ₹-1,180.89 | -1.2329% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.376298929318724%. |
+| 28 | 2026-10-22 04:44:59 IST | XAUUSDT | LONG | LOSS | ₹-272.66 | -0.2839% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3485995912970309%. |
+| 29 | 2026-10-21 05:14:59 IST | XAUUSDT | LONG | LOSS | ₹-363.44 | -0.3770% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.3736380379153625%. |
+| 30 | 2026-10-16 21:14:59 IST | XAUUSDT | LONG | LOSS | ₹-21.55 | -0.0223% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.5784550162440151%. |
+| 31 | 2026-10-15 16:14:59 IST | XAUUSDT | LONG | PROFIT | ₹127.92 | 0.1328% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.13157894736842105%. |
+| 32 | 2026-10-13 21:29:59 IST | XAUUSDT | LONG | LOSS | ₹-320.56 | -0.3317% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.21949532269109354%. |
+| 33 | 2026-10-09 16:44:59 IST | XAUUSDT | LONG | PROFIT | ₹1,028.76 | 1.0761% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.1804820151092377%. |
+| 34 | 2026-10-07 10:29:59 IST | XAUUSDT | LONG | LOSS | ₹-639.04 | -0.6640% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.2492785796680249%. |
+| 35 | 2026-10-02 21:29:59 IST | XAUUSDT | LONG | LOSS | ₹-1,143.91 | -1.1746% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=1.1770020651175557%. |
+| 36 | 2026-09-30 06:44:59 IST | XAUUSDT | LONG | PROFIT | ₹604.99 | 0.6251% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.301169313685053%. |
+| 37 | 2026-09-28 06:44:59 IST | XAUUSDT | LONG | LOSS | ₹-1,464.07 | -1.4903% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.8778511259540704%. |
+| 38 | 2026-09-25 08:59:59 IST | XAUUSDT | LONG | LOSS | ₹-320.72 | -0.3254% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.2820545992679788%. |
+| 39 | 2026-09-24 23:14:59 IST | XAUUSDT | LONG | LOSS | ₹-683.73 | -0.6889% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.38738331693043265%. |
+| 40 | 2026-09-23 10:59:59 IST | XAUUSDT | LONG | LOSS | ₹-753.24 | -0.7532% | Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.11179079269419598%. |
 
 ## Full trade details
+
+### Trade 40 — LOSS — XAUUSDT
+
+- Trade ID: `OB_XAUUSDT-40-1798440299999`
+- Strategy: **XAUUSDT Order Block**
+- Timeframe: **15m**
+- Direction: **LONG**
+- Entry time: **2026-12-28 12:14:59 IST**
+- Entry signal: **BULLISH_OB**
+- Why entry was taken: Confirmed bullish order block: the identified OB candle was the last down candle before 5 required up candles; entry executed at the confirmation-candle close. Detected move=0.13548741445458315%.
+- Entry price: **₹338,456.0316**
+- Quantity: **0.2872653643348306**
+- Entry value/cost: **₹97,226.70**
+- Stop: **Not used — this strategy exits on a confirmed bearish order block.**
+- Target: **Not fixed — position remains open until a confirmed bearish order block.**
+- Exit time: **2026-12-28 17:44:59 IST**
+- Exit signal: **BEARISH_OB**
+- Why position was closed/reduced: Confirmed bearish order block: opposite OB signal closed the full long position at the confirmation-candle close. Detected move=0.17987104872644824%.
+- Exit price: **₹337,201.0635**
+- Exit value/proceeds: **₹96,866.19**
+- Gross P&L: **₹-360.51**
+- Fees/charges: **₹0.00**
+- Net P&L: **₹-360.51**
+- Profit/Loss percentage: **-0.3708%**
+- Holding period: **0d 5h 30m**
+- Notes: Entry OB candle=2026-12-28 10:45:00 IST; exit OB candle=2026-12-28 16:15:00 IST; use_wicks=False; threshold=0%.
 
 ### Trade 39 — LOSS — XAUUSDT
 
