@@ -1,16 +1,16 @@
 # NIFTY 15m Order-Block Paper Trader — Latest
 
 - Starting demo money: **₹100,000.00**
-- Current equity: **₹103,044.91**
+- Current equity: **₹103,235.90**
 - Cash: **₹0.00**
-- Total P&L: **₹3,044.91 (3.04%)**
+- Total P&L: **₹3,235.90 (3.24%)**
 - Realized P&L: **₹3,081.97**
-- Unrealized P&L: **₹-37.05**
+- Unrealized P&L: **₹153.93**
 - Closed trades: **16** | Wins: **5** | Losses: **11** | Win rate: **31.25%**
 - Max drawdown: **6.37%**
-- Latest source close: **25,305.000000 INR**
+- Latest source close: **25,351.900391 INR**
 - Quote currency: **INR**
-- Last processed candle: `2026-12-28T08:44:59.999000+00:00`
+- Last processed candle: `2026-12-28T09:59:59.999000+00:00`
 
 ## Position
 
@@ -22,10 +22,10 @@
 ## Latest detected order block
 
 - Signal: **BULLISH_OB**
-- Confirmation time: `2026-12-28T07:59:59.999000+00:00`
-- Original OB candle open time: `2026-12-28T06:30:00+00:00`
-- OB high / avg / low: **25319.599609 / 25276.524414 / 25233.449219**
-- Move used by indicator: **0.2185%**
+- Confirmation time: `2026-12-28T09:59:59.999000+00:00`
+- Original OB candle open time: `2026-12-28T08:30:00+00:00`
+- OB high / avg / low: **25315.199219 / 25306.274414 / 25297.349609**
+- Move used by indicator: **0.1905%**
 
 ## Rules mirrored from the supplied Pine indicator
 
