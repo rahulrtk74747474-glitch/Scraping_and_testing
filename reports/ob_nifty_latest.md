@@ -1,31 +1,28 @@
 # NIFTY 15m Order-Block Paper Trader — Latest
 
 - Starting demo money: **₹100,000.00**
-- Current equity: **₹103,235.90**
-- Cash: **₹0.00**
-- Total P&L: **₹3,235.90 (3.24%)**
-- Realized P&L: **₹3,081.97**
-- Unrealized P&L: **₹153.93**
-- Closed trades: **16** | Wins: **5** | Losses: **11** | Win rate: **31.25%**
+- Current equity: **₹103,075.45**
+- Cash: **₹103,075.45**
+- Total P&L: **₹3,075.45 (3.08%)**
+- Realized P&L: **₹3,075.45**
+- Unrealized P&L: **₹0.00**
+- Closed trades: **17** | Wins: **5** | Losses: **12** | Win rate: **29.41%**
 - Max drawdown: **6.37%**
-- Latest source close: **25,351.900391 INR**
+- Latest source close: **25,223.300781 INR**
 - Quote currency: **INR**
-- Last processed candle: `2026-12-28T09:59:59.999000+00:00`
+- Last processed candle: `2026-12-29T09:59:59.999000+00:00`
 
 ## Position
 
-- Status: **LONG / fully invested**
-- Entry time: `2026-12-28T07:59:59.999000+00:00`
-- Entry price: **25,314.099609 INR**
-- Quantity (synthetic units): **4.0721166304**
+_Flat. Waiting for the next confirmed bullish order block._
 
 ## Latest detected order block
 
-- Signal: **BULLISH_OB**
-- Confirmation time: `2026-12-28T09:59:59.999000+00:00`
-- Original OB candle open time: `2026-12-28T08:30:00+00:00`
-- OB high / avg / low: **25315.199219 / 25306.274414 / 25297.349609**
-- Move used by indicator: **0.1905%**
+- Signal: **BEARISH_OB**
+- Confirmation time: `2026-12-29T05:44:59.999000+00:00`
+- Original OB candle open time: `2026-12-29T04:15:00+00:00`
+- OB high / avg / low: **25428.849609 / 25410.825195 / 25392.800781**
+- Move used by indicator: **0.3639%**
 
 ## Rules mirrored from the supplied Pine indicator
 
