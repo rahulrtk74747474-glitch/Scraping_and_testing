@@ -8,8 +8,8 @@
 - Unrealized P&L estimate: **$0.0000**
 - Closed trades: **97** | Wins: **26** | Losses: **71** | Win rate: **26.80%**
 - Max drawdown: **17.96%**
-- Last BTCUSDT close: **$48,055.84**
-- Last processed candle close time (ms): `1798567199999`
+- Last BTCUSDT close: **$48,078.74**
+- Last processed candle close time (ms): `1798587899999`
 
 ## Open position
 
