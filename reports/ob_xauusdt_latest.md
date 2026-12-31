@@ -1,28 +1,31 @@
 # XAUUSDT 15m Order-Block Paper Trader — Latest
 
 - Starting demo money: **₹100,000.00**
-- Current equity: **₹96,866.19**
-- Cash: **₹96,866.19**
-- Total P&L: **₹-3,133.81 (-3.13%)**
+- Current equity: **₹97,652.63**
+- Cash: **₹0.00**
+- Total P&L: **₹-2,347.37 (-2.35%)**
 - Realized P&L: **₹-3,133.81**
-- Unrealized P&L: **₹0.00**
+- Unrealized P&L: **₹786.44**
 - Closed trades: **40** | Wins: **13** | Losses: **27** | Win rate: **32.50%**
 - Max drawdown: **7.09%**
-- Latest source close: **3,534.500000 USD**
-- USD/INR used this run: **93.6750**
-- Last processed candle: `2026-12-30T23:14:59.999000+00:00`
+- Latest source close: **3,576.100098 USD**
+- USD/INR used this run: **93.7625**
+- Last processed candle: `2026-12-31T06:14:59.999000+00:00`
 
 ## Position
 
-_Flat. Waiting for the next confirmed bullish order block._
+- Status: **LONG / fully invested**
+- Entry time: `2026-12-31T02:29:59.999000+00:00`
+- Entry price: **3,547.300049 USD**
+- Quantity (synthetic units): **0.2912360369**
 
 ## Latest detected order block
 
-- Signal: **BEARISH_OB**
-- Confirmation time: `2026-12-30T16:14:59.999000+00:00`
-- Original OB candle open time: `2026-12-30T14:45:00+00:00`
-- OB high / avg / low: **3569.500000 / 3563.500000 / 3557.500000**
-- Move used by indicator: **0.8408%**
+- Signal: **BULLISH_OB**
+- Confirmation time: `2026-12-31T02:29:59.999000+00:00`
+- Original OB candle open time: `2026-12-31T01:00:00+00:00`
+- OB high / avg / low: **3530.500000 / 3524.949951 / 3519.399902**
+- Move used by indicator: **0.6126%**
 
 ## Rules mirrored from the supplied Pine indicator
 
