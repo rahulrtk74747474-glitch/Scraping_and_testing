@@ -1,21 +1,21 @@
 # BANKNIFTY 15m SMC Major-Swing Paper Trader — Latest
 
 - Starting demo money: **₹100,000.00**
-- Current equity: **₹107,437.07**
-- Cash: **₹88,782.19**
-- Total P&L: **₹7,437.07 (7.44%)**
-- Realized / unrealized: **₹7,503.32 / ₹-66.25**
+- Current equity: **₹107,408.91**
+- Cash: **₹88,719.30**
+- Total P&L: **₹7,408.91 (7.41%)**
+- Realized / unrealized: **₹7,410.36 / ₹-1.44**
 - Max drawdown: **2.76%**
-- Last processed candle: **2026-12-30T09:59:59.999000+00:00**
-- Next same-side size: **50.000000% of current position unless a BUY reverses first**
+- Last processed candle: **2026-12-31T09:59:59.999000+00:00**
+- Next same-side size: **50.000000% of current cash unless a SELL reverses first**
 
 ## Position
 
-- LONG qty: **0.2974319208** | cost basis: **₹18,721.12**
+- LONG qty: **0.2974319208** | cost basis: **₹18,691.05**
 
 ## Latest confirmed major swing
 
-- **SELL** confirmed 2026-12-30T06:29:59.999000+00:00; pivot candle 2026-12-30T03:45:00+00:00; pivot 63,365.199219 INR
+- **BUY** confirmed 2026-12-31T07:44:59.999000+00:00; pivot candle 2026-12-31T05:00:00+00:00; pivot 62,261.148438 INR
 
 ## Updated sizing rules
 
