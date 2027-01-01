@@ -1,33 +1,33 @@
 {
   "buy_sequence_base_inr": 0.0,
-  "buy_step": 1,
-  "cash_inr": 22182.855184699645,
+  "buy_step": 0,
+  "cash_inr": 44228.14930540754,
   "equity_peak_inr": 102614.89688871641,
-  "last_executed_notional_inr": 22182.855184699645,
+  "last_executed_notional_inr": 22045.2941207079,
   "last_executed_qty": 0.004800178249759702,
-  "last_executed_side": "BUY",
-  "last_processed_close_time": 1798804799999,
-  "last_sequence_direction": "BUY",
+  "last_executed_side": "SELL",
+  "last_processed_close_time": 1798833599999,
+  "last_sequence_direction": "SELL",
   "last_signal": {
-    "confirmed_close_time": 1798761599999,
-    "confirmed_price": 49382.95,
-    "pivot_open_time": 1798603200000,
-    "pivot_price": 47703.3,
+    "confirmed_close_time": 1798833599999,
+    "confirmed_price": 49089.83,
+    "pivot_open_time": 1798675200000,
+    "pivot_price": 51691.63,
     "sig_sens": 10,
-    "signal": "BUY"
+    "signal": "SELL"
   },
   "losses": 13,
   "max_drawdown_pct": 38.66996617328613,
   "position": {
     "avg_entry_price_inr": 4574067.041652418,
-    "cost_basis_inr": 46459.53727979523,
+    "cost_basis_inr": 24503.20015351259,
     "first_entry_time": 1792007999999,
     "last_buy_time": 1798761599999,
-    "last_sell_time": 1798545599999,
-    "qty": 0.010157161418213791
+    "last_sell_time": 1798833599999,
+    "qty": 0.005356983168454089
   },
-  "realized_pnl_inr": -31357.60753550513,
-  "sell_executions": 17,
+  "realized_pnl_inr": -31268.65054107987,
+  "sell_executions": 18,
   "sell_sequence_base_qty": 0.0,
   "sell_step": 0,
   "starting_capital_inr": 100000.0,
@@ -35,5 +35,5 @@
   "symbol": "BTCUSDT",
   "timeframe": "4h",
   "version": 1,
-  "wins": 4
+  "wins": 5
 }
